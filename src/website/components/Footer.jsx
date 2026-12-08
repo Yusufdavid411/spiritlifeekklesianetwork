@@ -38,7 +38,7 @@ const Footer = () => {
 
           <div className="footer-socials">
             <a
-              href="https://youtube.com/@judezakwoyi?si=scCwEitMSw9Dc7iA"
+              href="https://www.youtube.com/live/lCXcarvb6lU?si=zGJ_CpKuikFlfkzo"
               target="_blank"
               rel="noreferrer"
               aria-label="YouTube"
@@ -65,7 +65,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://www.instagram.com/jude_zakwoyi?igsh=dnhoMnd3Y3IybDM3"
+              href="https://www.instagram.com/rev.judezakwoyi/"
               target="_blank"
               rel="noreferrer"
               aria-label="Instagram"
@@ -74,7 +74,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://www.threads.net/@jude_zakwoyi"
+              href="https://www.threads.com/@rev.judezakwoyi"
               target="_blank"
               rel="noreferrer"
               aria-label="Threads"
@@ -83,7 +83,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://www.tiktok.com/@judezakwoyi?_t=ZM-8skmJ16vqSs&_r=1"
+              href="https://tiktok.com/@judezakwoyi"
               target="_blank"
               rel="noreferrer"
               aria-label="TikTok"
@@ -91,6 +91,16 @@ const Footer = () => {
               <FontAwesomeIcon icon={faTiktok} />
             </a>
           </div>
+
+          <a
+            className="footer-tv"
+            href="https://www.youtube.com/live/XO1-YyPCDoc?si=g26qGWUSze2Sp0f5"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <FontAwesomeIcon icon={faYoutube} aria-hidden="true" />
+            <span>SpiritLife TV</span>
+          </a>
         </div>
 
         {/* ================= QUICK LINKS ================= */}
