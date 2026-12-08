@@ -1,14 +1,11 @@
-import React from "react"
 import "./footer.css"
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome"
-import {
-  faFacebook,
-  faYoutube,
-  faTiktok,
-  faTelegram,
-  faInstagram,
-  faSquareThreads,
-} from "@fortawesome/free-brands-svg-icons"
+import youtubeIcon from "../assets/social/youtube.svg"
+import facebookIcon from "../assets/social/facebook.png"
+import telegramIcon from "../assets/social/telegram.svg"
+import instagramIcon from "../assets/social/instagram.png"
+import threadsIcon from "../assets/social/threads.png"
+import tiktokIcon from "../assets/social/tiktok.png"
 import {
   faLocationDot,
   faDownload,
@@ -43,7 +40,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="YouTube"
             >
-              <FontAwesomeIcon icon={faYoutube} />
+              <img className="footer-social-icon" src={youtubeIcon} alt="" />
             </a>
 
             <a
@@ -52,7 +49,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="Facebook"
             >
-              <FontAwesomeIcon icon={faFacebook} />
+              <img className="footer-social-icon" src={facebookIcon} alt="" />
             </a>
 
             <a
@@ -61,7 +58,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="Telegram"
             >
-              <FontAwesomeIcon icon={faTelegram} />
+              <img className="footer-social-icon" src={telegramIcon} alt="" />
             </a>
 
             <a
@@ -70,7 +67,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="Instagram"
             >
-              <FontAwesomeIcon icon={faInstagram} />
+              <img className="footer-social-icon" src={instagramIcon} alt="" />
             </a>
 
             <a
@@ -79,7 +76,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="Threads"
             >
-              <FontAwesomeIcon icon={faSquareThreads} />
+              <img className="footer-social-icon" src={threadsIcon} alt="" />
             </a>
 
             <a
@@ -88,7 +85,7 @@ const Footer = () => {
               rel="noreferrer"
               aria-label="TikTok"
             >
-              <FontAwesomeIcon icon={faTiktok} />
+              <img className="footer-social-icon" src={tiktokIcon} alt="" />
             </a>
           </div>
 
@@ -98,7 +95,7 @@ const Footer = () => {
             target="_blank"
             rel="noreferrer"
           >
-            <FontAwesomeIcon icon={faYoutube} aria-hidden="true" />
+            <img className="footer-social-icon" src={youtubeIcon} alt="" />
             <span>SpiritLife TV</span>
           </a>
         </div>
